@@ -1,0 +1,28 @@
+[project]
+name = "chefmate"
+version = "0.0.1"
+description = "The perfect cooking companion! Track and save recipes, take notes and share!"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Raul Villa", email = "ravisanse@gmail.com" }
+]
+dependencies = [
+    "flet>=0.80.5"
+]
+
+[dependency-groups]
+dev = [
+    "flet-cli>=0.80.5",
+    "flet-desktop-light>=0.80.5",
+    "flet-web>=0.80.5",
+]
+
+[tool.flet]
+org = "com.laner"
+product = "chefmate"
+company = "Laner"
+copyright = "Copyright (C) 2023-2026 by Laner"
+
+[tool.flet.app]
+path = "src"
